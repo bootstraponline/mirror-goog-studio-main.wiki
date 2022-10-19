@@ -67,7 +67,7 @@ git clone --mirror https://android.googlesource.com/platform/tools/base
 
 git remote update
 
-git push --mirror git@github.bootstraponline/mirror-goog-studio-main.git
+git push --mirror git@github.com:bootstraponline/mirror-goog-studio-main.git
 ```
 
 - https://android.googlesource.com/platform/tools/base/
